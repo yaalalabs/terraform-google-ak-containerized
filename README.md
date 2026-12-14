@@ -1,3 +1,6 @@
+> [!IMPORTANT]
+> Moved to [`open-agent-kernel/terraform-google-ak-containerized`](https://github.com/open-agent-kernel/terraform-google-ak-containerized); registry source `open-agent-kernel/ak-containerized/google`. This repository is archived and gets no new versions.
+
 # Open Agent Kernel - GCP Containerized Module
 
 A comprehensive Terraform module for deploying containerized applications on GCP using Cloud Run with always-on capability (min_instance_count≥1), API Gateway, and optional state management with Memorystore Redis or Firestore.
